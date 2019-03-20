@@ -24,7 +24,7 @@ ThisCord, a Discord clone, is a chat application that allows users to create pub
 
 ### 6. Production README (04/05/2018, 0.5 days)
 
-****BONUS FEATURE
+**BONUS FEATURE**
 ### 7. Search/Add friends (04/04/2019, 1 day)
   + Users can add friends 
   + Users can search for friends
