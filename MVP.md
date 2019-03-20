@@ -14,7 +14,7 @@ ThisCord, a Discord clone, is a chat application that allows users to create pub
   + Mods can delete Servers
   * Mods can upload Server profile pictures 
 
-### 4. Servers (03/31/2019, 3 days)
+### 4. Channels within servers (03/31/2019, 3 days)
   + Multiple users can join Servers
   + Mods can make multiple channel in server
 
