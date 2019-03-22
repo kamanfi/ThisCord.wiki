@@ -103,7 +103,7 @@
     ui: {
 
     loading: true/false
-
+    modal: login_modal
     },
 
     errors: {
