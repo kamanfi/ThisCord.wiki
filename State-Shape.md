@@ -37,6 +37,7 @@
         moderator_id: 1,
         img_url: "mydisk/goat/pretendingtobealamb.jpg",
         Text_Channels:[1]
+        Users: [1,2,3]
       },
       25: {
         id: 25,
@@ -44,6 +45,7 @@
         moderator_id: 2,
         img_url: "mydisk/lamb/goatundercover.jpg"
         Text_Channels[2,3]
+        Users: [1,2,3]
       }
     }
 
