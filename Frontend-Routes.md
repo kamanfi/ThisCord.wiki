@@ -1,4 +1,4 @@
-      Our components are organized as follows:
+      My components are organized as follows:
 
       Root
        App
