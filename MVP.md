@@ -20,6 +20,8 @@ ThisCord, a Discord clone, is a chat application that allows users to create pub
 
 ### 5. Chat (04/02/2019, 2 day)
   + Implement chat functionality in server
+  + Users can create messages
+  + Users can read messages
 
 ### 6. Private Chat (04/03/2018, 1 days)
   + Implement private chat functionality via private servers
