@@ -46,7 +46,7 @@ moderator_id references the creator of the server, a user from the users table
 |---|---|---|
 | id  | integer  | not null, unique|
 | server_id  | string  | not null, indexed, foreign key |
-| channel_name  | string  | not null |
+| name  | string  | not null |
 | created_at  | string | not null |
 | created_at | string | not null |
 | updated_at | string | not null 
@@ -99,7 +99,7 @@ server_id refers to a Server from the Server Table
 |---|---|---|
 | id  | integer  | not null, unique|
 | server_id  | integer  | not null, indexed, foreign key |
-| channel_name  | string  | not null |
+| name  | string  | not null |
 | created_at  | string | not null |
 | created_at | string | not null |
 | updated_at | string | not null 
