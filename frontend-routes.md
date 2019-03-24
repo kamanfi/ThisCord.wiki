@@ -3,30 +3,14 @@
       Root
        App
         NavBar1: will be always on the left side of the screen it will hold icons that will correspond to 
-            **`__`**     servers user has joined.
-        NavBar2: will hold channels of server users has joined, it will be displayed next to navbar1, it will 
-                 change based on input from navbar1.
-        ChatComponent(Main component): it will be broken i
- 
-      Footer
-     The following routes, defined in App, will render components between NavBar and Footer.
+                 servers user has joined.
+        NavBar2(Server list component): will hold channels of server users has joined, it will be displayed next 
+                                        to navBar1, it will change based on input from navBar1.
+         ChatComponent(Main component): has a text input where  user can type messages and a textArea that will
+                                        display messages that that are from all users in the server. It will be 
+                                        displayed once a user has joined a server.
+       
+         StatusDisplay: Will only be displayed once a user joins a server, it will show online status of users 
+                        who have joined server.
 
-/
-Splash
-/login
-SessionForm
-/signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+
