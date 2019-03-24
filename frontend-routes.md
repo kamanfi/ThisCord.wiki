@@ -14,3 +14,26 @@
                         who have joined server.
 
 
+***
+
+
+     The following routes, defined in App, will render components between NavBar and Footer.
+
+            / 
+             Splash
+            /login 
+              login_modal
+            /signup
+              signup_modal
+            /me
+              NavBar1
+              NavBar2(with current "private servers" DM"
+              splash in place of ChatComponent
+           /channel/1/1
+              NavBar1
+              NavBar2(wi display channels of server)
+              Chat Component
+           
+             
+              
+
