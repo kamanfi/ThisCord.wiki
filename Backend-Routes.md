@@ -2,7 +2,17 @@
     Backend Routes
     HTML
     GET / StaticPagesController#root
+
+
+
+***
+
+
     API Endpoints
+
+
+***
+
     users
     GET /api/users - returns the user information of all users.
     POST /api/users - sign up
@@ -34,4 +44,4 @@
    
     GET /api/messages- returns all messages (filtered by server that message belongs to, using a selector).
     GET /api/messages/:id - returns relevant information about message (eg, author of message)
-    POST /api/messages - creates message
+    POST /api/messages - creates messag
